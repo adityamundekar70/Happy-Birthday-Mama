@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Mama ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+    <canvas id="fireworks"></canvas>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts" aria-hidden="true">
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero">
+
+        <p class="top-label">A SPECIAL DAY • A SPECIAL PERSON</p>
+
+        <div class="gold-line"></div>
+
+        <p class="small-heading">CELEBRATING YOU</p>
+
+        <h1>
+            HAPPY BIRTHDAY
+            <br>
+            <span>MAMA</span>
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <p class="date">27 DECEMBER</p>
+
+        <p class="subtitle">
+            A day filled with love, happiness and beautiful memories.
+        </p>
+
+        <a href="#memories" class="explore">
+            EXPLORE THE CELEBRATION ↓
+        </a>
+
+    </header>
+
+
+    <!-- LITTLE BOY WISH -->
+    <section class="kid-section reveal" id="kidWish">
+
+        <p class="section-label">A LITTLE SURPRISE</p>
+
+        <h2>SOMEONE HAS A MESSAGE FOR YOU!</h2>
+
+        <div class="kid-scene">
+
+            <div class="balloon balloon-one">🎈</div>
+            <div class="balloon balloon-two">🎈</div>
+            <div class="balloon balloon-three">🎈</div>
+
+            <div class="speech-bubble" id="speechBubble">
+                Hello Mama! 👋
+                <br>
+                I have a special wish for you!
+            </div>
+
+            <!-- CARTOON BOY -->
+            <div class="cartoon-boy" id="cartoonBoy">
+
+                <div class="boy-head">
+
+                    <div class="hair"></div>
+
+                    <div class="boy-eyes">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="boy-smile"></div>
+
+                    <div class="boy-ear left-ear"></div>
+                    <div class="boy-ear right-ear"></div>
+
+                </div>
+
+                <div class="boy-neck"></div>
+
+                <div class="boy-body">
+                    <div class="shirt-design">★</div>
+                </div>
+
+                <div class="boy-arm left-arm"></div>
+                <div class="boy-arm right-arm"></div>
+
+                <div class="boy-legs">
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="boy-shoes">
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="kid-caption">
+            A special birthday wish, just for you!
+        </p>
+
+        <button class="kid-button" id="wishButton" onclick="playKidWish()">
+            🔊 LISTEN TO MY WISH
+        </button>
+
+    </section>
+
+
+    <!-- MUSIC-FREE PHOTO SECTION -->
+    <section id="memories" class="main-photo reveal">
+
+        <p class="section-label">THE MOMENT</p>
+
+        <h2>A BEAUTIFUL MEMORY</h2>
+
+        <div class="photo-frame">
+            <img src="birthday.jpeg" alt="Birthday memory">
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery-section reveal">
+
+        <p class="section-label">LITTLE MOMENTS</p>
+
+        <h2>MEMORIES TO CHERISH</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="birthday1.jpeg" alt="Memory 1">
+            </div>
+
+            <div class="gallery-item">
+                <img src="birthday2.jpeg" alt="Memory 2">
+            </div>
+
+            <div class="gallery-item">
+                <img src="birthday3.jpeg" alt="Memory 3">
+            </div>
+
+            <div class="gallery-item">
+                <img src="birthday4.jpeg" alt="Memory 4">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WISH -->
+    <section class="wish-section reveal">
+
+        <div class="wish-card">
+
+            <div class="star">✦</div>
+
+            <p class="section-label">A WISH FROM THE HEART</p>
+
+            <h2>Dear Mama,</h2>
+
+            <p class="wish-text">
+                May your life be filled with happiness, success
+                and beautiful memories.
+
+                May every new day bring you more reasons to smile.
+            </p>
+
+            <div class="signature">
+                With Love ❤️
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE GIFT -->
+    <section class="surprise-section reveal">
+
+        <p class="section-label">ONE LAST THING</p>
+
+        <h2>A LITTLE SURPRISE FOR YOU</h2>
+
+        <p class="surprise-subtitle">
+            Something special is waiting inside...
+        </p>
+
+        <button
+            class="gift-button"
+            id="giftButton"
+            onclick="openSurprise()"
+        >
+
+            <span class="gift-emoji">🎁</span>
+
+            <span class="gift-caption">
+                TAP TO OPEN YOUR GIFT
+            </span>
+
+        </button>
+
+    </section>
+
+
+    <!-- SURPRISE POPUP -->
+    <div class="modal" id="surpriseModal">
+
+        <div class="modal-card">
+
+            <button class="close-btn" onclick="closeSurprise()">×</button>
+
+            <div class="modal-stars">✦ ✧ ✦</div>
+
+            <div class="modal-cake">🎂</div>
+
+            <p class="section-label">A SPECIAL MESSAGE</p>
+
+            <h2>HAPPY BIRTHDAY MAMA!</h2>
+
+            <p>
+                May your days be full of laughter,
+                your heart full of peace,
+                and your life full of wonderful moments.
+            </p>
+
+            <div class="modal-love">
+                You deserve all the happiness! ❤️
+            </div>
+
+            <button class="close-message" onclick="closeSurprise()">
+                THANK YOU ✨
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-line"></div>
+
+        <p>MADE WITH ❤️ FOR MAMA</p>
+
+        <small>
+            A celebration of love, memories and happiness.
+        </small>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
